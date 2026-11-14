@@ -1,0 +1,341 @@
+{
+  "site": {
+    "title": "BERKIOS Docs",
+    "tagline": "Créez vos applications avec BERKIOS Studio, Code et Core."
+  },
+  "sections": [
+    {
+      "id": "commencer",
+      "title": "Démarrer",
+      "pages": [
+        {
+          "file": "commencer/choisir.md",
+          "title": "Studio, Core ou Code ?"
+        },
+        {
+          "file": "commencer/telecharger.md",
+          "title": "Télécharger le Studio"
+        },
+        {
+          "file": "commencer/installer.md",
+          "title": "Depuis les sources, Code et Core"
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "title": "Studio",
+      "pages": [
+        {
+          "group": "Les bases",
+          "file": "studio/01-demarrer.md",
+          "title": "Démarrer avec le Studio"
+        },
+        {
+          "file": "studio/02-composants-et-identifiants.md",
+          "title": "Composants et identifiants"
+        },
+        {
+          "file": "studio/03-premier-script.md",
+          "title": "Écrire son premier script"
+        },
+        {
+          "group": "Aller plus loin",
+          "file": "studio/04-commandes-et-calculs.md",
+          "title": "Commandes et calculs"
+        },
+        {
+          "file": "studio/09-messages-et-dialogues.md",
+          "title": "Messages et dialogues"
+        },
+        {
+          "file": "studio/10-fonctions-et-code-interface.md",
+          "title": "Fonctions et code d'interface"
+        },
+        {
+          "group": "Qualité",
+          "file": "studio/05-debogage-et-bonnes-pratiques.md",
+          "title": "Débogage et bonnes pratiques"
+        },
+        {
+          "file": "studio/06-projets-pratiques.md",
+          "title": "Projets pratiques"
+        },
+        {
+          "file": "studio/07-limites-runtime.md",
+          "title": "Aperçu et application générée"
+        },
+        {
+          "group": "Projets avancés",
+          "file": "studio/modules-application.md",
+          "title": "Modules d'application"
+        },
+        {
+          "file": "studio/ecrans-modulaires.md",
+          "title": "Écrans modulaires"
+        },
+        {
+          "file": "studio/code-interface-et-navigation.md",
+          "title": "Code d'interface et navigation"
+        },
+        {
+          "group": "Données et fichiers",
+          "file": "studio/sqlite-actions.md",
+          "title": "Actions SQLite"
+        },
+        {
+          "file": "studio/tableaux-medias-sql.md",
+          "title": "Tableaux, médias, SQL"
+        },
+        {
+          "file": "studio/acces-fichiers-externes.md",
+          "title": "Accès aux fichiers externes"
+        },
+        {
+          "group": "Sécurité et Excel",
+          "file": "studio/securite-avancee.md",
+          "title": "Sécurité applicative"
+        },
+        {
+          "file": "studio/excel-moteur.md",
+          "title": "Moteur Excel"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "Core",
+      "pages": [
+        {
+          "group": "Le langage",
+          "file": "core/premiers-pas.md",
+          "title": "Vos premiers pas"
+        },
+        {
+          "file": "core/fonctions-et-modules.md",
+          "title": "Fonctions et modules"
+        },
+        {
+          "file": "core/classes-et-types.md",
+          "title": "Types, classes et héritage"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code (.bk)",
+      "pages": [
+        {
+          "group": "Décrire une application",
+          "file": "code/premier-fichier.md",
+          "title": "Votre premier fichier .bk"
+        },
+        {
+          "file": "code/interfaces-et-modeles.md",
+          "title": "Interfaces et modèles de données"
+        },
+        {
+          "file": "code/ligne-de-commande.md",
+          "title": "Outils en ligne de commande"
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "title": "Modules",
+      "pages": [
+        {
+          "group": "Prise en main",
+          "file": "modules/apercu.md",
+          "title": "Vue d'ensemble"
+        },
+        {
+          "file": "modules/format-bkl.md",
+          "title": "Créer une bibliothèque (.bkl)"
+        },
+        {
+          "group": "Bibliothèques BERKIOS CODE",
+          "file": "modules/datetime.md",
+          "title": "datetime : date et heure"
+        },
+        {
+          "file": "modules/uuid.md",
+          "title": "uuid : identifiants uniques"
+        },
+        {
+          "file": "modules/randomy.md",
+          "title": "randomy : hasard"
+        },
+        {
+          "file": "modules/golib.md",
+          "title": "golib : chemins de fichiers"
+        },
+        {
+          "file": "modules/requeto.md",
+          "title": "requeto : requêtes HTTP"
+        },
+        {
+          "file": "modules/easyapi.md",
+          "title": "easyapi : créer des API"
+        },
+        {
+          "file": "modules/pdflab.md",
+          "title": "pdflab : générer des PDF"
+        },
+        {
+          "file": "modules/pdfreader.md",
+          "title": "pdfreader : lire des PDF"
+        },
+        {
+          "file": "modules/video.md",
+          "title": "video : lecteur vidéo"
+        },
+        {
+          "file": "modules/mygame.md",
+          "title": "mygame : jeux 2D"
+        },
+        {
+          "group": "Modules natifs",
+          "file": "modules/passo.md",
+          "title": "Passo : mots de passe"
+        },
+        {
+          "file": "modules/passo-authentification.md",
+          "title": "Passo : authentification"
+        },
+        {
+          "file": "modules/berkrypt.md",
+          "title": "Berkrypt : bcrypt"
+        },
+        {
+          "file": "modules/ftplab.md",
+          "title": "ftpLab : FTP / FTPS"
+        },
+        {
+          "file": "modules/kconnect.md",
+          "title": "KConnect : connexion"
+        },
+        {
+          "file": "modules/kpartage.md",
+          "title": "KPartage : partage"
+        },
+        {
+          "file": "modules/batterie.md",
+          "title": "Batterie"
+        },
+        {
+          "file": "modules/reseau-natif.md",
+          "title": "État du réseau"
+        }
+      ]
+    },
+    {
+      "id": "galerie",
+      "title": "Galerie",
+      "pages": [
+        {
+          "file": "galerie/presentation.md",
+          "title": "Présentation et exemples",
+          "slug": ""
+        },
+        {
+          "group": "Débuter avec Core",
+          "file": "galerie/bonjour-berkios.md",
+          "title": "01 · Bonjour BERKIOS"
+        },
+        {
+          "file": "galerie/remise-et-total.md",
+          "title": "02 · Remise et total à payer"
+        },
+        {
+          "file": "galerie/compte-bancaire.md",
+          "title": "03 · Compte bancaire"
+        },
+        {
+          "group": "Applications avec Code",
+          "file": "galerie/ma-premiere-application.md",
+          "title": "04 · Ma première application"
+        },
+        {
+          "file": "galerie/gestion-de-stock.md",
+          "title": "05 · Gestion de stock"
+        },
+        {
+          "file": "galerie/messages-et-dialogues.md",
+          "title": "07 · Messages et dialogues"
+        },
+        {
+          "file": "galerie/outil-en-ligne-de-commande.md",
+          "title": "09 · Outil en ligne de commande"
+        },
+        {
+          "group": "Applications avec le Studio",
+          "file": "galerie/gestion-des-clients.md",
+          "title": "06 · Gestion des clients"
+        },
+        {
+          "file": "galerie/navigation-laterale.md",
+          "title": "08 · Navigation latérale"
+        },
+        {
+          "file": "galerie/echeances-et-chronometre.md",
+          "title": "10 · Échéances et chronomètre"
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Référence",
+      "pages": [
+        {
+          "file": "reference/cli.md",
+          "title": "Ligne de commande"
+        },
+        {
+          "file": "reference/fonctions-excel.md",
+          "title": "Fonctions Excel"
+        },
+        {
+          "file": "reference/commandes-projet-build.md",
+          "title": "Commandes de projet et de build"
+        },
+        {
+          "file": "reference/schema-projet.md",
+          "title": "Schéma des projets"
+        },
+        {
+          "file": "reference/08-cent-nouvelles-commandes.md",
+          "title": "Catalogue des commandes"
+        },
+        {
+          "file": "reference/maintenir-la-doc.md",
+          "title": "Maintenir cette documentation"
+        }
+      ]
+    },
+    {
+      "id": "formation",
+      "title": "Formation",
+      "pages": [
+        {
+          "file": "formation/experts.md",
+          "title": "Être formé par nos experts"
+        }
+      ]
+    },
+    {
+      "id": "apropos",
+      "title": "À propos",
+      "pages": [
+        {
+          "file": "apropos/pourquoi.md",
+          "title": "Pourquoi BERKIOS existe"
+        },
+        {
+          "file": "apropos/auteur.md",
+          "title": "L'auteur et le nom BERKIOS"
+        }
+      ]
+    }
+  ]
+}

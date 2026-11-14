@@ -1,0 +1,12 @@
+{
+  "name": "berkios-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Documentation officielle BERKIOS (docs.berkios.online)",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node serve.mjs 4000",
+    "check": "node scripts/check-snippets.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
