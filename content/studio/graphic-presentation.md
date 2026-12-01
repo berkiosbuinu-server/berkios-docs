@@ -57,3 +57,17 @@ La présence d'une cible dans l'interface ne signifie pas que tous les composant
 6. Choisissez une cible de génération compatible avec le projet.
 
 **Documentation technique :** [dépôt BERKIOS Graphic Studio](https://github.com/berkiosbuinu-server) · [Documentation BERKIOS](https://docs.berkios.online)
+
+## Découvrir le Studio en images
+
+![Accueil de BERKIOS Graphic Studio 2026](/assets/studio/03-accueil-studio.webp)
+
+*L'accueil présente les modes de programmation, les projets récents et les actions pour créer ou importer un projet.*
+
+![Connexion au compte BERKIOS](/assets/studio/01-connexion-compte.webp)
+
+*La connexion au compte BERKIOS permet d'accéder au compte et à l'abonnement. Les informations personnelles sont masquées.*
+
+![Profil et abonnement](/assets/studio/02-profil-abonnement-licence.webp)
+
+*La page de compte affiche l'offre active et l'espace d'activation d'une licence.*

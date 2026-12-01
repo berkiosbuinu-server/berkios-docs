@@ -69,3 +69,13 @@ desktop-tauri/src-tauri/target/release/bundle/nsis/
 **La compilation échoue.** Vérifiez les versions de Node.js, Rust et Visual Studio Build Tools, puis relancez l'installation des dépendances.
 
 > La compilation d'un installateur depuis les sources et l'installation d'un installateur déjà construit sont deux opérations différentes. Les outils de développement ci-dessus ne sont pas tous nécessaires à l'utilisateur final.
+
+## Écrans du compte et du premier lancement
+
+![Connexion au compte BERKIOS](/assets/studio/01-connexion-compte.webp)
+
+*Écran de connexion du compte BERKIOS. Les données personnelles sont masquées.*
+
+![Accueil après connexion](/assets/studio/03-accueil-studio.webp)
+
+*Après connexion, l'accueil permet de choisir un mode de programmation ou de reprendre un projet.*

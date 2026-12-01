@@ -38,3 +38,13 @@ Avant la publication :
 4. testez sur appareil ou navigateur ;
 5. vérifiez les autorisations, les fichiers et les API utilisées ;
 6. conservez les journaux de build en cas d'échec.
+
+## Aperçu mobile avec QR Code
+
+![Émulateur mobile et QR Code](/assets/studio/10-emulateur-mobile-qr-code.webp)
+
+*Le panneau Émulateur affiche une session, un QR Code et les instructions de connexion d'un appareil. Le QR Code et l'adresse temporaire sont masqués dans cette copie publique : ne scannez pas cette image.*
+
+![Cibles de génération et déploiement](/assets/studio/07-deploiements-et-builds.webp)
+
+*L'onglet Déploiements présente les cibles de génération et les options d'hébergement disponibles dans cette version.*

@@ -49,3 +49,13 @@ Avant d'utiliser une extension, vérifiez sa version, ses dépendances, les prop
 - Vérifiez le rendu à plusieurs tailles d'écran.
 - Testez le composant dans l'aperçu et dans chaque build cible.
 - Évitez de supposer qu'un composant tiers est sûr ou compatible sans examiner sa provenance.
+
+## Exemple du catalogue et des composants
+
+![Bibliothèque de composants dans l'éditeur](/assets/studio/05-editeur-visuel.webp)
+
+*La bibliothèque affiche les catégories et les composants disponibles. Le panneau de droite expose les propriétés de l'élément sélectionné.*
+
+![Composants disponibles dans le ruban Insertion](/assets/studio/06-ruban-insertion.webp)
+
+*Le ruban Insertion donne accès aux composants de base, aux contrôles et aux éléments graphiques.*

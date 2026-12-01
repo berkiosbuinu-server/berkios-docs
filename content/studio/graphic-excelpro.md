@@ -36,3 +36,9 @@ ExcelPro dépend également de ses services locaux et de son runtime. Si le pann
 
 - [Fonctions Excel](../reference/fonctions-excel.md)
 - [Moteur Excel existant](excel-moteur.md)
+
+## Ateliers de données et outils de génération
+
+![Atelier BERKIOS SQL](/assets/studio/08-atelier-berkios-sql.webp)
+
+*L'atelier BERKIOS SQL présente l'éditeur de script, les commandes de conception de base de données et le résultat de compilation locale.*
