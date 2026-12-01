@@ -62,3 +62,13 @@ Le mode réseau et les exigences HTTPS dépendent de la configuration retenue.
 ## Galerie existante
 
 La section [Galerie](../galerie/) contient des guides et exemples BERKIOS déjà publiés : première application, gestion de stock, navigation latérale, messages et dialogues, ainsi que des outils en ligne de commande.
+
+## Aperçu des espaces de travail
+
+![Éditeur principal](/assets/studio/05-editeur-visuel.webp)
+
+*Exemple de l'éditeur visuel utilisé pour concevoir une interface.*
+
+![Atelier BERKIOS SQL](/assets/studio/08-atelier-berkios-sql.webp)
+
+*Exemple d'un atelier spécialisé intégré à l'écosystème BERKIOS.*

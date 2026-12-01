@@ -48,3 +48,13 @@ Le Studio comporte des thèmes clairs et sombres. La coque responsive adapte les
 6. Enregistrez, puis vérifiez le résultat avec l'aperçu.
 
 Les noms et la disposition de certains contrôles peuvent évoluer d'une version à l'autre. Reportez-vous au numéro de version affiché dans le Studio.
+
+## Repères visuels de l'interface
+
+![Éditeur visuel BERKIOS Graphic Studio](/assets/studio/05-editeur-visuel.webp)
+
+*L'éditeur rassemble le ruban, la bibliothèque à gauche, le canevas au centre et les propriétés à droite. Les rails donnent accès au projet, aux interfaces, à la palette, aux calques et au code.*
+
+![Ruban Insertion](/assets/studio/06-ruban-insertion.webp)
+
+*L'onglet Insertion regroupe les composants et commandes de création d'interface.*

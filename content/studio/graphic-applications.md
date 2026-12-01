@@ -45,3 +45,9 @@ Lancez l'aperçu et vérifiez chaque interface, action et scénario. Testez éga
 - Gardez les scripts courts et nommez clairement les fonctions.
 - Évitez de supposer qu'une API ou une bibliothèque est disponible sur toutes les cibles.
 - Enregistrez fréquemment et testez après chaque changement important.
+
+## Créer un projet : écran de configuration
+
+![Paramètres du nouveau projet](/assets/studio/04-creation-projet.webp)
+
+*La fenêtre de création permet de définir le nom, la version, la description, l'auteur, la langue et les plateformes cibles du projet.*

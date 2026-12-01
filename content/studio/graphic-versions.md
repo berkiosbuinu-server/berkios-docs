@@ -48,3 +48,11 @@ Utilisez le canal de distribution officiel et lisez les notes associées à la v
 Les sources de cette documentation sont les fichiers README, CHANGELOG, notes de versions, guides d'installation et documents d'architecture de l'archive 0.7.336. Pour les changements postérieurs, consultez le dépôt source et les notes de la version concernée.
 
 [Consulter le dépôt BERKIOS Graphic Studio](https://github.com/berkiosbuinu-server)
+
+## Captures de la version documentée
+
+Les captures suivantes correspondent à l'interface BERKIOS Graphic Studio 2026 **v0.7.336** fournie pour cette documentation.
+
+![Accueil BERKIOS Graphic Studio 2026 v0.7.336](/assets/studio/03-accueil-studio.webp)
+
+![Onglet Déploiements BERKIOS Graphic Studio 2026 v0.7.336](/assets/studio/07-deploiements-et-builds.webp)
