@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "BERKIOS Docs",
-    "tagline": "Créez vos applications avec BERKIOS Studio, Code et Core."
+    "tagline": "Documentation officielle de BERKIOS Graphic Studio 2026, BERKIOS Code et BERKIOS Core."
   },
   "sections": [
     {
@@ -35,50 +35,61 @@
         {
           "group": "Découvrir et installer",
           "file": "studio/graphic-installation.md",
-          "title": "Installation"
+          "title": "Installation",
+          "slug": "installation"
         },
         {
           "file": "studio/graphic-interface.md",
-          "title": "Interface graphique"
+          "title": "Interface graphique",
+          "slug": "interface-graphique"
         },
         {
           "group": "Créer et programmer",
           "file": "studio/graphic-applications.md",
-          "title": "Création d'applications"
+          "title": "Création d'applications",
+          "slug": "creation-applications"
         },
         {
           "file": "studio/graphic-code.md",
-          "title": "BERKIOS Code"
+          "title": "BERKIOS Code",
+          "slug": "berkios-code"
         },
         {
           "file": "studio/graphic-python.md",
-          "title": "BERKIOS Python"
+          "title": "BERKIOS Python",
+          "slug": "berkios-python"
         },
         {
           "group": "Tester, générer et étendre",
           "file": "studio/graphic-mobile-web.md",
-          "title": "Mode mobile et Web"
+          "title": "Mode mobile et Web",
+          "slug": "mobile-web"
         },
         {
           "file": "studio/graphic-excelpro.md",
-          "title": "Mode ExcelPro"
+          "title": "Mode ExcelPro",
+          "slug": "excelpro"
         },
         {
           "file": "studio/graphic-components.md",
-          "title": "Bibliothèque de composants"
+          "title": "Bibliothèque de composants",
+          "slug": "bibliotheque-composants"
         },
         {
           "group": "Apprendre et dépanner",
           "file": "studio/graphic-examples.md",
-          "title": "Exemples et tutoriels"
+          "title": "Exemples et tutoriels",
+          "slug": "exemples-tutoriels"
         },
         {
           "file": "studio/graphic-faq.md",
-          "title": "FAQ et dépannage"
+          "title": "FAQ et dépannage",
+          "slug": "faq"
         },
         {
           "file": "studio/graphic-versions.md",
-          "title": "Versions et nouveautés"
+          "title": "Versions et nouveautés",
+          "slug": "versions"
         },
         {
           "group": "Les bases",
