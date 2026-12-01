@@ -82,6 +82,19 @@
           "slug": "exemples-tutoriels"
         },
         {
+          "group": "Tutoriels pratiques",
+          "file": "studio/tutorial-site-web.md",
+          "title": "Créer un site Web"
+        },
+        {
+          "file": "studio/tutorial-python-analyse-ventes.md",
+          "title": "Analyser des ventes avec Python"
+        },
+        {
+          "file": "studio/tutorial-facturation-pdf-excel.md",
+          "title": "Facturation PDF et Excel"
+        },
+        {
           "file": "studio/graphic-faq.md",
           "title": "FAQ et dépannage",
           "slug": "faq"
